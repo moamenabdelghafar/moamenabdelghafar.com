@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
  <url>
-  <loc>https://moamenabdelghafar.com/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>1.0</priority>
+  <loc>https://moamenabdelghafar.com/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>1.0</priority>
   <xhtml:link rel="alternate" hreflang="en" href="https://moamenabdelghafar.com/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://moamenabdelghafar.com/ar/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://moamenabdelghafar.com/"/>
@@ -20,7 +20,7 @@
   <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-portfolio-vodica-al-shabrawy-1440.webp</image:loc><image:title>VODiCA Al Shabrawy — App Store Website</image:title><image:caption>VODiCA Al Shabrawy — App Store Website — designed and developed by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
  </url>
  <url>
-  <loc>https://moamenabdelghafar.com/ar/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
+  <loc>https://moamenabdelghafar.com/ar/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
   <xhtml:link rel="alternate" hreflang="en" href="https://moamenabdelghafar.com/"/>
   <xhtml:link rel="alternate" hreflang="ar" href="https://moamenabdelghafar.com/ar/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://moamenabdelghafar.com/"/>
@@ -36,7 +36,68 @@
   <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-lifestyle-portrait-864.webp</image:loc><image:title>مؤمن عبد الغفار — لايف ستايل</image:title><image:caption>مؤمن عبد الغفار — صورة طبيعية بضوء النهار بقميص رمادي فاتح</image:caption></image:image>
  </url>
  <url>
-  <loc>https://moamenabdelghafar.com/about/</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  <loc>https://moamenabdelghafar.com/about/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
   <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-studio-portrait-864.webp</image:loc><image:title>Moamen Abdelghafar — مؤمن عبد الغفار — About</image:title><image:caption>Moamen Abdelghafar (مؤمن عبد الغفار) in a calm, softly lit studio</image:caption></image:image>
+ </url>
+
+ <url>
+  <loc>https://moamenabdelghafar.com/work/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  <xhtml:link rel="alternate" hreflang="en" href="https://moamenabdelghafar.com/work/"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://moamenabdelghafar.com/ar/work/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://moamenabdelghafar.com/work/"/>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-portfolio-deniz-suleymanoglu-1440.webp</image:loc><image:title>Dr. Deniz Süleymanoğlu — Dental Profile Website</image:title><image:caption>Dr. Deniz Süleymanoğlu — Dental Profile Website — designed and developed by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-portfolio-vodica-al-shabrawy-1440.webp</image:loc><image:title>VODiCA Al Shabrawy — App Store Website</image:title><image:caption>VODiCA Al Shabrawy — App Store Website — designed and developed by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+ </url>
+ <url>
+  <loc>https://moamenabdelghafar.com/ar/work/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <xhtml:link rel="alternate" hreflang="en" href="https://moamenabdelghafar.com/work/"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://moamenabdelghafar.com/ar/work/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://moamenabdelghafar.com/work/"/>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-portfolio-deniz-suleymanoglu-1440.webp</image:loc><image:title>موقع الدكتورة دنيز سليمان أوغلو — طبيبة أسنان</image:title><image:caption>موقع الدكتورة دنيز سليمان أوغلو — من تصميم وتطوير مؤمن عبد الغفار (Moamen Abdelghafar)</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-portfolio-vodica-al-shabrawy-1440.webp</image:loc><image:title>VODiCA الشبراوي — موقع متجر تطبيقات</image:title><image:caption>VODiCA الشبراوي — موقع متجر تطبيقات من تصميم وتطوير مؤمن عبد الغفار (Moamen Abdelghafar)</image:caption></image:image>
+ </url>
+ <url>
+  <loc>https://moamenabdelghafar.com/work/deniz-suleymanoglu/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  <xhtml:link rel="alternate" hreflang="en" href="https://moamenabdelghafar.com/work/deniz-suleymanoglu/"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://moamenabdelghafar.com/ar/work/deniz-suleymanoglu/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://moamenabdelghafar.com/work/deniz-suleymanoglu/"/>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-deniz-suleymanoglu-desktop-1440.webp</image:loc><image:title>Dr. Deniz Süleymanoğlu — Dental Profile Website</image:title><image:caption>Desktop view of the Dr. Deniz Süleymanoğlu dental profile website designed and built by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-deniz-suleymanoglu-arabic-1440.webp</image:loc><image:title>Arabic view of the Deniz Süleymanoğlu profile website</image:title><image:caption>Arabic-language view of the Dr. Deniz Süleymanoğlu profile website designed by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-deniz-suleymanoglu-contact-1440.webp</image:loc><image:title>Deniz Süleymanoğlu website — contact and posts</image:title><image:caption>Posts and contact section of the Deniz Süleymanoğlu website designed by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-deniz-suleymanoglu-mobile-780.webp</image:loc><image:title>Deniz Süleymanoğlu website — mobile</image:title><image:caption>Mobile view of the Dr. Deniz Süleymanoğlu dental profile website by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-deniz-suleymanoglu-desktop-og.jpg</image:loc><image:title>Dr. Deniz Süleymanoğlu — Dental Profile Website</image:title><image:caption>Dr. Deniz Süleymanoğlu dental profile website, designed and built by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+ </url>
+ <url>
+  <loc>https://moamenabdelghafar.com/ar/work/deniz-suleymanoglu/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <xhtml:link rel="alternate" hreflang="en" href="https://moamenabdelghafar.com/work/deniz-suleymanoglu/"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://moamenabdelghafar.com/ar/work/deniz-suleymanoglu/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://moamenabdelghafar.com/work/deniz-suleymanoglu/"/>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-deniz-suleymanoglu-desktop-1440.webp</image:loc><image:title>موقع الدكتورة دنيز سليمان أوغلو</image:title><image:caption>عرض مكتبي لموقع الدكتورة دنيز سليمان أوغلو من تصميم وتطوير مؤمن عبد الغفار</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-deniz-suleymanoglu-arabic-1440.webp</image:loc><image:title>العرض العربي لموقع الدكتورة دنيز سليمان أوغلو</image:title><image:caption>العرض العربي لموقع الدكتورة دنيز سليمان أوغلو من تصميم مؤمن عبد الغفار</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-deniz-suleymanoglu-contact-1440.webp</image:loc><image:title>التواصل والمنشورات في موقع دنيز سليمان أوغلو</image:title><image:caption>قسم المنشورات والتواصل في موقع الدكتورة دنيز سليمان أوغلو من تصميم مؤمن عبد الغفار</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-deniz-suleymanoglu-mobile-780.webp</image:loc><image:title>موقع دنيز سليمان أوغلو على الجوال</image:title><image:caption>عرض الجوال لموقع الدكتورة دنيز سليمان أوغلو من تصميم مؤمن عبد الغفار</image:caption></image:image>
+ </url>
+ <url>
+  <loc>https://moamenabdelghafar.com/work/vodica/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  <xhtml:link rel="alternate" hreflang="en" href="https://moamenabdelghafar.com/work/vodica/"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://moamenabdelghafar.com/ar/work/vodica/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://moamenabdelghafar.com/work/vodica/"/>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-vodica-al-shabrawy-desktop-1440.webp</image:loc><image:title>VODiCA Al Shabrawy — App Store Website</image:title><image:caption>Desktop homepage of the VODiCA Al Shabrawy app store website designed and built by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-vodica-al-shabrawy-catalog-1440.webp</image:loc><image:title>VODiCA Al Shabrawy catalog</image:title><image:caption>Category tiles and app catalog on the VODiCA Al Shabrawy website designed by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-vodica-al-shabrawy-app-page-1440.webp</image:loc><image:title>VODiCA Al Shabrawy app page</image:title><image:caption>An individual app page on the VODiCA Al Shabrawy website designed by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-vodica-al-shabrawy-identity-1440.webp</image:loc><image:title>VODiCA Al Shabrawy identity</image:title><image:caption>Three-dimensional VODiCA identity cube on the website designed by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-vodica-al-shabrawy-mobile-780.webp</image:loc><image:title>VODiCA Al Shabrawy — mobile</image:title><image:caption>Mobile homepage of the VODiCA Al Shabrawy website by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-vodica-al-shabrawy-desktop-og.jpg</image:loc><image:title>VODiCA Al Shabrawy — App Store Website</image:title><image:caption>VODiCA Al Shabrawy app store website, designed and built by Moamen Abdelghafar (مؤمن عبد الغفار)</image:caption></image:image>
+ </url>
+ <url>
+  <loc>https://moamenabdelghafar.com/ar/work/vodica/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <xhtml:link rel="alternate" hreflang="en" href="https://moamenabdelghafar.com/work/vodica/"/>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://moamenabdelghafar.com/ar/work/vodica/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://moamenabdelghafar.com/work/vodica/"/>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-vodica-al-shabrawy-desktop-1440.webp</image:loc><image:title>VODiCA الشبراوي — موقع متجر تطبيقات</image:title><image:caption>الصفحة الرئيسية لموقع VODiCA الشبراوي من تصميم وتطوير مؤمن عبد الغفار</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-vodica-al-shabrawy-catalog-1440.webp</image:loc><image:title>كتالوج VODiCA الشبراوي</image:title><image:caption>الفئات وشبكة التطبيقات في موقع VODiCA الشبراوي من تصميم مؤمن عبد الغفار</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-vodica-al-shabrawy-app-page-1440.webp</image:loc><image:title>صفحة تطبيق في VODiCA الشبراوي</image:title><image:caption>صفحة تطبيق تفصيلية في موقع VODiCA الشبراوي من تصميم مؤمن عبد الغفار</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-vodica-al-shabrawy-identity-1440.webp</image:loc><image:title>هوية VODiCA الشبراوي</image:title><image:caption>مكعب الهوية ثلاثي الأبعاد في موقع VODiCA الشبراوي من تصميم مؤمن عبد الغفار</image:caption></image:image>
+  <image:image><image:loc>https://moamenabdelghafar.com/assets/img/moamen-abdelghafar-work-vodica-al-shabrawy-mobile-780.webp</image:loc><image:title>VODiCA الشبراوي على الجوال</image:title><image:caption>الصفحة الرئيسية على الجوال لموقع VODiCA الشبراوي من تصميم مؤمن عبد الغفار</image:caption></image:image>
  </url>
 </urlset>
