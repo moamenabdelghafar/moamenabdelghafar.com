@@ -241,3 +241,19 @@ footer .ar{font-size:14px}
 .rtl .project-pager .next{text-align:left;border-left:0;border-right:1px solid var(--line)}
 .rtl .project-pager .prev{text-align:right}
 @media (max-width:640px){.rtl .project-pager .next,.rtl .project-pager .prev{text-align:right}.rtl .project-pager .next{border-right:0;border-top:1px solid var(--line)}}
+
+/* seo-batch-5 additions */
+footer .foot-links{display:flex;flex-wrap:wrap;gap:0 14px}
+footer .foot-links a{display:inline-block;padding:14px 6px;color:var(--silver);transition:color .2s}
+footer .foot-links a:hover{color:var(--white)}
+.principles h2{margin:0 0 6px;font-size:18px;font-weight:600}
+.article-grid .service h3{font-size:20px;line-height:1.3;margin:28px 0 12px}
+.article-grid .service p{font-size:15px}
+.article-grid .service .link-arrow{margin-top:22px}
+.articles{padding-top:0}
+.rtl .article-grid .service+.service{padding-right:28px}
+.rtl .article-grid .service:last-child{border-left:0}
+.link-row{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:40px}
+.link-row .link-arrow{margin-top:0}
+.lang-en-block{direction:ltr;text-align:right}
+@media (max-width:860px){.rtl .article-grid .service,.rtl .article-grid .service+.service{padding:36px 0;border-left:0}}
